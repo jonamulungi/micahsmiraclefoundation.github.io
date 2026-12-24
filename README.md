@@ -1,11 +1,24 @@
-<div align="center">
+# Micah's Miracle Foundation website
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A static website: no build step and no database.
 
-  <h1>Built with AI Studio</h2>
+## Files
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `index.html`: the page that loads the site
+- `assets/site.js`: page content and behaviour (compiled)
+- `assets/site.css`: styles
+- `img/`: logo, photos and team portraits
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## View it on a computer
 
-</div>
+From this folder, run `python3 -m http.server 8000`, then open http://localhost:8000
+
+Opening `index.html` by double-clicking will not work, because browsers block the script when it is not served.
+
+## Put it on hosting
+
+Upload everything in this repository except `README.md` to the hosting's web folder (`public_html` on cPanel).
+
+## Not connected yet
+
+The donation, contact, volunteer and job application forms do not send or charge anything. They ask visitors to call the foundation.
