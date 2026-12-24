@@ -21,4 +21,4 @@ Upload everything in this repository except `README.md` to the hosting's web fol
 
 ## Not connected yet
 
-The donation, contact, volunteer and job application forms do not send or charge anything. They ask visitors to call the foundation.
+The donation, contact, volunteer and job application forms do not send or charge anything. They ask visitors to email info@micahsmiraclefoundation.org or call the foundation.
